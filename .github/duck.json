@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    {
+      "name": "radarr",
+      "repo": "Radarr/Radarr",
+      "pattern": "^v\\d+\\.\\d+\\.\\d+\\.\\d+$",
+      "stripPattern": "^v",
+      "versioning": { "scheme": "numeric", "parts": 4 },
+      "includePrereleases": true,
+      "assetPattern": "^Radarr\\.[a-z]+\\.\\d+\\.\\d+\\.\\d+\\.\\d+\\.linux-core-x64\\.tar\\.gz$"
+    }
+  ]
+}

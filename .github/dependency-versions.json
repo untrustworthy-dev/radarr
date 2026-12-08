@@ -1,0 +1,7 @@
+{
+  "radarr": {
+    "version": "7.1.0.10948",
+    "url": "https://github.com/Radarr/Radarr/releases/download/v7.1.0.10948/Radarr.develop.7.1.0.10948.linux-core-x64.tar.gz",
+    "sha256": "ba0d09a9b2d314fc3b0ec8dee19ad8152951f32c01dd3d54e33370d7b5a60a70"
+  }
+}
