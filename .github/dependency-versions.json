@@ -1,7 +1,7 @@
 {
   "radarr": {
-    "version": "7.1.2.11103",
-    "url": "https://github.com/Radarr/Radarr/releases/download/v7.1.2.11103/Radarr.master.7.1.2.11103.linux-core-x64.tar.gz",
-    "sha256": "098be55e1fa51a23fb5aa3f8450df6c7e182b9369b02efdf214553349d429677"
+    "version": "7.2.0.11156",
+    "url": "https://github.com/Radarr/Radarr/releases/download/v7.2.0.11156/Radarr.develop.7.2.0.11156.linux-core-x64.tar.gz",
+    "sha256": "0de73abd23975cb9175feba2263619ec6f877bfb7b0df8fbf1c4605115c384f7"
   }
 }
